@@ -1,36 +1,83 @@
-<<<<<<< HEAD
-# React + TypeScript + Vite
+# Sanjana Chauhan — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A personal portfolio for **Sanjana Chauhan**, built to introduce her work and background as a software developer. The site brings projects, technical skills, experience, education, and contact details together in a responsive, animated interface.
 
-Currently, two official plugins are available:
+## Highlights
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Responsive layout for desktop, tablet, and mobile
+- Dark and light themes
+- Animated introduction and scroll-reveal effects
+- Project gallery with technology filters and project detail dialogs
+- Skills, experience, education, and achievement highlights
+- Contact form that opens a pre-filled Gmail compose window
+- Reduced-motion preference support
+- SEO title and description metadata
 
-## React Compiler
+## Tech stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19 and TypeScript
+- Vite
+- Framer Motion
+- Lucide React
+- CSS with responsive layouts and theme variables
 
-## Expanding the Oxlint configuration
+## Getting started
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+### Requirements
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+- Node.js compatible with Vite 8
+- npm
+
+### Install and run
+
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
-=======
-# Portfolio
->>>>>>> 83817225d86da2d1ab7c5aca8531157162ca9871
+Vite prints the local development URL after the server starts.
+
+## Scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the local development server |
+| `npm run build` | Type-check and create a production build in `dist/` |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run Oxlint |
+
+## Project structure
+
+```text
+.
+├── index.html           # Page title and SEO metadata
+├── public/              # Static files served as-is
+└── src/
+    ├── App.tsx          # Portfolio sections and interactive behavior
+    ├── App.css          # Components, responsive layout, and themes
+    ├── index.css         # Global styles and reset
+    ├── main.tsx          # React entry point
+    └── assets/           # Source assets
+```
+
+## Updating portfolio content
+
+Most portfolio content is maintained in [`src/App.tsx`](./src/App.tsx):
+
+- Edit the `projects` list to update project titles, descriptions, categories, and technology tags.
+- Edit the `skills` object to update the skill groups.
+- Update the statistics, experience, education, and contact details in their corresponding sections.
+- Add verified repository and demo links to a project before presenting those links in its detail dialog.
+
+The contact form uses the recipient address configured in `submitContact`. It opens Gmail with the visitor's name, email, and message pre-filled; it does not send or store messages on a server.
+
+To offer a downloadable resume, add the approved PDF to `public/` and point the Resume link in `src/App.tsx` to that file.
+
+## Production build
+
+```bash
+npm run build
+npm run preview
+```
+
+The generated site is written to `dist/`.
